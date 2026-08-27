@@ -9,7 +9,7 @@ services:
     healthCheckPath: /health      # Render calls this to check the app is alive
     envVars:
       - key: AI_PROVIDER
-        value: "mock"             # change to a provider once a key is set
+        value: "DeepSeek"             # change to a provider once a key is set
 
       # 'sync: false' means: this setting exists, but its value is typed
       # into the Render dashboard, never written in this file.
